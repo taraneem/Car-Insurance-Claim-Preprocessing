@@ -1,0 +1,18 @@
+'''
+Cleaning Notes:
+
+- Convert the following columns to numerical data:
+(INCOME, HOME_VAL, BLUEBOOK, OLDCLAIM and CLM_AMT) --> Float
+
+- Handle car_age column (-3.00) Negative value
+
+- gender ,	education ,	occupation  , mstatus , urbanicity  , car_type --> remove z_
+
+- drop NANS in [age] < 0.07%
+
+- Fill Missing Values in [yoj, car_age] using Median.
+
+- Fill Missing Values in [income , home_val] using KNNInmputer.
+
+- Fill Missing Values in [occupation] using Const.Value
+'''
